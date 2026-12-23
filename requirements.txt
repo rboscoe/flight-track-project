@@ -1,0 +1,2 @@
+# Local sample preparation uses only the Python standard library.
+# The tested Databricks environment includes PySpark, Delta Lake and Matplotlib.
